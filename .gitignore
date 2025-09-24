@@ -1,0 +1,18 @@
+# Godot
+.import/
+.godot/
+export/
+*.translation
+
+# C# no Godot
+.mono/
+**/bin/
+**/obj/
+
+# IDE / SO
+.vscode/
+.idea/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
